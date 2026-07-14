@@ -1,18 +1,18 @@
 <p align="center">
   <a href="https://github.com/michaelyurachek">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=8957e5&fontSize=54&height=90&width=954&text=Hello!%20I'm%20Michael%20Yurachek" alt="Hello! I&#39;m Michael Yurachek" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2f81f7&fontSize=54&height=90&width=954&text=Hello!%20I'm%20Michael%20Yurachek" alt="Hello! I&#39;m Michael Yurachek" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=430&height=44&lines=I%20love%20to%20design%20websites!" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=56d4dd&center=true&vCenter=true&width=685&height=44&lines=I%20love%20to%20design%20websites!;Contact%20me%20to%20get%20a%20website%20made%20for%20you!!!" alt="Typing headlines" />
 </p>
 
 ### 🚀 About Me
 
 Frontend Web Designer and currently wanting to make a web agency to help small businesses.
 
-🔭 &nbsp;I'm currently working on **therecordcollect**  
+🔭 &nbsp;I'm currently working on **[The Record Collect](https://michaelyurachek.com/therecordcollect/)**  
 🌱 &nbsp;I'm currently learning **Vite React**  
 💬 &nbsp;Ask me about **cheese pizza**  
 😄 &nbsp;Pronouns: **he/him**  
@@ -48,14 +48,14 @@ Frontend Web Designer and currently wanting to make a web agency to help small b
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=michaelyurachek&show_icons=true&theme=tokyonight&title_color=8957e5&icon_color=8957e5&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=michaelyurachek&layout=compact&theme=tokyonight&title_color=8957e5&icon_color=8957e5&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=michaelyurachek&show_icons=true&theme=tokyonight&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=michaelyurachek&layout=compact&theme=tokyonight&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
 
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=michaelyurachek&bg_color=00000000&color=8957e5&line=8957e5&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=michaelyurachek&bg_color=00000000&color=2f81f7&line=2f81f7&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
 </p>
 
 ### 💭 Dev Quote
